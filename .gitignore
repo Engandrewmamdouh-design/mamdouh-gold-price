@@ -1,0 +1,6 @@
+.env
+bot/data/
+*.db
+*.db-*
+__pycache__/
+.pytest_cache/
