@@ -25,6 +25,8 @@ docker build -f bot/Dockerfile -t mamdouh-bot .
 docker run -d --restart unless-stopped --env-file .env -v mamdouh-data:/data -p 8000:8000 mamdouh-bot
 ```
 
+أو على Railway: `railway.json` بيظبط البناء لوحده. ضيف Volume على `/data`، وحط المتغيرات في Variables.
+
 اتأكد إن `https://<الدومين>/health` بيرجع `{"ok":true}`. شغّل نسخة واحدة فقط.
 
 ### 4. Meta
